@@ -1,0 +1,15 @@
+set,model,mode,rubric,correct,n,fraction,source
+v2test,base,first,strict_overall,176,300,0.586667,report_v4_test.md
+v2test,finetuned_v3,first,strict_overall,273,300,0.91,report_v4_test.md
+v2test,finetuned_v4,first,strict_overall,261,300,0.87,report_v4_test.md
+human2,base,first,strict_overall,52,90,0.577778,report_human2_v4.md
+human2,finetuned_v3,first,strict_overall,65,90,0.722222,report_human2_v4.md
+human2,finetuned_v4,first,strict_overall,66,90,0.733333,report_human2_v4.md
+protocol/ok,v3,A,kind,95,161,0.590062,after_v3_A.after_tools.summary.json
+protocol/ok,v3,A,kind_v4,128,161,0.795031,after_v3_A.after_tools.summary.json
+protocol/ok,v3,B,kind,121,161,0.751553,after_v3_B.after_tools.summary.json
+protocol/ok,v3,B,kind_v4,155,161,0.962733,after_v3_B.after_tools.summary.json
+protocol/ok,v4,A,kind,125,161,0.776398,after_v4_A.after_tools.summary.json
+protocol/ok,v4,A,kind_v4,159,161,0.987578,after_v4_A.after_tools.summary.json
+protocol/ok,v4,B,kind,127,161,0.78882,after_v4_B.after_tools.summary.json
+protocol/ok,v4,B,kind_v4,161,161,1.0,after_v4_B.after_tools.summary.json
