@@ -1,0 +1,5 @@
+label,samples,mean_ms,p50_ms,p95_ms,p99_ms,min_ms,max_ms,failed,mean_received_bytes,window_ms,samples_per_second
+baseline-keywords,600,15.735,15.0,20,24,12,51,0,4254,10334,58.06077
+baseline-mbti,600,27.985,28.0,33,37,22,39,0,1272,10305,58.22416
+optimized-keywords,600,8.923333,9.0,10,12,8,33,0,4254,9928,60.43513
+optimized-mbti,600,7.213333,7.0,9,9,6,11,0,1273,9901,60.59994
